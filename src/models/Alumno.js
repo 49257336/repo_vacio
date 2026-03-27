@@ -1,0 +1,2 @@
+let DNI;
+let nombre;
